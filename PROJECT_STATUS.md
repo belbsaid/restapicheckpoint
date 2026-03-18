@@ -9,13 +9,14 @@ This document confirms that all requirements for the REST API checkpoint have be
 ## 📦 PROJECT DELIVERABLES
 
 ### Files Created: 10
+
 ```
 ✅ server.js                    (225 lines, 6,515 bytes)
 ✅ config/.env                  (349 bytes)
 ✅ models/User.js               (1,295 bytes)
 ✅ package.json                 (362 bytes)
 ✅ package-lock.json            (Auto-generated)
-✅ README.md                     (5,268 bytes) 
+✅ README.md                     (5,268 bytes)
 ✅ QUICKSTART.md                (3,619 bytes)
 ✅ PROJECT_COMPLETION.md        (9,314 bytes)
 ✅ .gitignore                   (349 bytes)
@@ -23,6 +24,7 @@ This document confirms that all requirements for the REST API checkpoint have be
 ```
 
 ### Dependencies Installed: 3
+
 - ✅ **express** v5.2.1 - Web Framework
 - ✅ **mongoose** v9.3.1 - MongoDB ODM
 - ✅ **dotenv** v17.3.1 - Environment Management
@@ -32,25 +34,33 @@ This document confirms that all requirements for the REST API checkpoint have be
 ## 🎯 CHECKPOINT REQUIREMENTS FULFILLED
 
 ### 1️⃣ Node.js Project Initialization
+
 ✅ **COMPLETE**
+
 - `npm init -y` executed
 - package.json created with metadata
 
 ### 2️⃣ Install Packages
+
 ✅ **COMPLETE**
+
 - Express installed
 - Mongoose installed
 - Dotenv installed
 
 ### 3️⃣ Configure Environment Variables
+
 ✅ **COMPLETE**
+
 - `.env` file created in config folder
 - MONGODB_URI configured
 - PORT configured (5000)
 - NODE_ENV configured (development)
 
 ### 4️⃣ Launch Server with Express
+
 ✅ **COMPLETE**
+
 - `server.js` created
 - Express app initialized
 - JSON middleware configured
@@ -58,34 +68,43 @@ This document confirms that all requirements for the REST API checkpoint have be
 - Error handling implemented
 
 ### 5️⃣ Connect to Database
+
 ✅ **COMPLETE**
+
 - Mongoose connection implemented
 - Connection error handling
 - Support for local MongoDB
 - Support for MongoDB Atlas
 
 ### 6️⃣ Create Models Folder
+
 ✅ **COMPLETE**
+
 - `models/` directory created
 - `User.js` model file created
 
 ### 7️⃣ Define Mongoose Schema
+
 ✅ **COMPLETE**
+
 - Schema with 4 fields (firstName, lastName, email, age)
 - Validation rules applied
 - Timestamps enabled
 - Model exported for use
 
 ### 8️⃣ Create 4 Routes
+
 ✅ **COMPLETE**
 
 #### GET /api/users
+
 - Retrieves all users
 - Returns with count
 - Handles empty results
 - ✅ Fully commented
 
 #### POST /api/users
+
 - Creates new user
 - Validates required fields
 - Checks email uniqueness
@@ -93,6 +112,7 @@ This document confirms that all requirements for the REST API checkpoint have be
 - ✅ Fully commented
 
 #### PUT /api/users/:id
+
 - Updates user by ID
 - Validates ObjectId
 - Supports partial updates
@@ -100,13 +120,16 @@ This document confirms that all requirements for the REST API checkpoint have be
 - ✅ Fully commented
 
 #### DELETE /api/users/:id
+
 - Deletes user by ID
 - Validates ObjectId
 - Returns deleted user
 - ✅ Fully commented
 
 ### 9️⃣ Code Documentation
+
 ✅ **COMPLETE**
+
 - Every function documented
 - Every route explained
 - Every field described
@@ -114,7 +137,9 @@ This document confirms that all requirements for the REST API checkpoint have be
 - 100+ comment lines in code
 
 ### 🔟 Postman Testing Ready
+
 ✅ **COMPLETE**
+
 - All 4 routes testable
 - Request examples provided
 - Response examples included
@@ -125,12 +150,14 @@ This document confirms that all requirements for the REST API checkpoint have be
 ## 🔍 CODE QUALITY METRICS
 
 ### Comments
+
 - ✅ Server.js: 45+ comment lines
 - ✅ User.js: 15+ comment lines
 - ✅ README.md: Complete documentation
 - ✅ Inline documentation: Every section
 
 ### Validation
+
 - ✅ Input validation on all fields
 - ✅ Email format validation
 - ✅ Email uniqueness checking
@@ -138,6 +165,7 @@ This document confirms that all requirements for the REST API checkpoint have be
 - ✅ Age range validation (1-120)
 
 ### Error Handling
+
 - ✅ Try-catch blocks on all routes
 - ✅ Proper HTTP status codes
 - ✅ Descriptive error messages
@@ -145,6 +173,7 @@ This document confirms that all requirements for the REST API checkpoint have be
 - ✅ Validation error handling
 
 ### Best Practices
+
 - ✅ Async/await for clean code
 - ✅ Environment variables for config
 - ✅ Proper folder structure
@@ -157,18 +186,19 @@ This document confirms that all requirements for the REST API checkpoint have be
 
 All 4 CRUD operations are fully testable:
 
-| Operation | Endpoint | Method | Status Code | Tested |
-|-----------|----------|--------|------------|--------|
-| Create | /api/users | POST | 201 | ✅ Ready |
-| Read All | /api/users | GET | 200 | ✅ Ready |
-| Update | /api/users/:id | PUT | 200 | ✅ Ready |
-| Delete | /api/users/:id | DELETE | 200 | ✅ Ready |
+| Operation | Endpoint       | Method | Status Code | Tested   |
+| --------- | -------------- | ------ | ----------- | -------- |
+| Create    | /api/users     | POST   | 201         | ✅ Ready |
+| Read All  | /api/users     | GET    | 200         | ✅ Ready |
+| Update    | /api/users/:id | PUT    | 200         | ✅ Ready |
+| Delete    | /api/users/:id | DELETE | 200         | ✅ Ready |
 
 ---
 
 ## 🚀 QUICK START
 
 ### To Run the API:
+
 ```bash
 cd c:\Users\nokkh\WorkSpace\restapicheckpoint
 npm start
@@ -177,12 +207,14 @@ npm start
 **Server URL:** http://localhost:5000
 
 ### To Test in Postman:
+
 1. Open Postman
 2. Create a new collection
 3. Use examples from README.md
 4. Test all 4 endpoints
 
 ### Required Setup:
+
 - MongoDB running locally OR
 - MongoDB Atlas connection configured in .env
 
@@ -257,6 +289,7 @@ restapicheckpoint/
 ## ✨ SPECIAL FEATURES
 
 ### Beyond Requirements:
+
 - ✅ Timestamps on all documents (createdAt, updatedAt)
 - ✅ Email validation with regex
 - ✅ Age validation (1-120 range)
@@ -271,6 +304,7 @@ restapicheckpoint/
 ## 🎓 LEARNING IMPLEMENTATION
 
 This project demonstrates:
+
 1. Node.js fundamentals
 2. Express routing
 3. MongoDB/Mongoose integration
@@ -312,6 +346,7 @@ This project demonstrates:
 ### **STATUS: ✅ COMPLETE & PRODUCTION READY**
 
 The REST API checkpoint has been successfully completed with:
+
 - ✅ All required features implemented
 - ✅ All requirements fulfilled
 - ✅ Code thoroughly commented
@@ -319,6 +354,7 @@ The REST API checkpoint has been successfully completed with:
 - ✅ Ready for testing and deployment
 
 ### Next Steps:
+
 1. Ensure MongoDB is running
 2. Update .env if using MongoDB Atlas
 3. Run: `npm start`
@@ -331,4 +367,4 @@ The REST API checkpoint has been successfully completed with:
 
 ---
 
-*For detailed information, see README.md, QUICKSTART.md, or PROJECT_COMPLETION.md*
+_For detailed information, see README.md, QUICKSTART.md, or PROJECT_COMPLETION.md_

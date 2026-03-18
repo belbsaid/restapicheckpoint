@@ -28,22 +28,26 @@ restapicheckpoint/
 ## ✨ Completed Tasks
 
 ### ✅ Task 1: Initialize Node.js Project
+
 - `npm init -y` executed
 - package.json created with default settings
 
 ### ✅ Task 2: Install Dependencies
+
 - **express** (v5.2.1) - Web framework
 - **mongoose** (v9.3.1) - MongoDB ODM
 - **dotenv** (v17.3.1) - Environment variables management
 - All dependencies installed successfully
 
 ### ✅ Task 3: Configure Environment Variables
+
 - Created `config/.env` file
 - MongoDB connection URI configured
 - Server port set to 5000
 - Environment set to development
 
 ### ✅ Task 4: Create Server
+
 - `server.js` created with Express setup
 - MongoDB connection implemented
 - JSON middleware configured
@@ -51,12 +55,14 @@ restapicheckpoint/
 - **Fully commented code** explaining every section
 
 ### ✅ Task 5: Connect Database
+
 - Mongoose connection implemented
 - Connection error handling
 - Support for local MongoDB and MongoDB Atlas
 - Async/await pattern for clean code
 
 ### ✅ Task 6: Create User Model
+
 - `models/User.js` created
 - Mongoose Schema defined with:
   - firstName (required, string)
@@ -69,17 +75,20 @@ restapicheckpoint/
 ### ✅ Task 7: Implement 4 CRUD Routes
 
 #### 🔵 GET /api/users
+
 - Retrieves all users from database
 - Returns array with count
 - Handles empty results gracefully
 
 #### 🟢 POST /api/users
+
 - Creates new user
 - Validates all required fields
 - Checks for duplicate emails
 - Returns 201 Created status
 
 #### 🟡 PUT /api/users/:id
+
 - Updates user by ID
 - Partial updates supported
 - ID validation
@@ -87,12 +96,14 @@ restapicheckpoint/
 - Returns 200 OK status
 
 #### 🔴 DELETE /api/users/:id
+
 - Removes user by ID
 - ID validation
 - Returns deleted user info
 - Returns 200 OK status
 
 ### ✅ Task 8: Error Handling
+
 - Try-catch blocks in all routes
 - Validation error handling
 - MongoDB error responses
@@ -105,7 +116,9 @@ restapicheckpoint/
   - 500 Internal Server Error
 
 ### ✅ Task 9: Code Comments
+
 All files contain comprehensive comments:
+
 - **server.js**: 225 lines with section headers and explanations
 - **models/User.js**: 45 lines explaining schema fields
 - **config/.env**: Configuration examples included
@@ -117,6 +130,7 @@ All files contain comprehensive comments:
 ## 🚀 How to Run
 
 ### Start the Server
+
 ```bash
 cd c:\Users\nokkh\WorkSpace\restapicheckpoint
 npm start
@@ -125,7 +139,9 @@ npm start
 Server will run on: **http://localhost:5000**
 
 ### Required: MongoDB Connection
+
 Ensure `.env` file has a valid MongoDB URI:
+
 ```
 # Local MongoDB
 MONGODB_URI=mongodb://localhost:27017/restapi_checkpoint
@@ -139,6 +155,7 @@ MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/dbname
 ## 🧪 Testing with Postman
 
 ### Test Case 1: Create User (POST)
+
 ```
 Request:
 POST http://localhost:5000/api/users
@@ -167,6 +184,7 @@ Response: 201 Created
 ```
 
 ### Test Case 2: Get All Users (GET)
+
 ```
 Request:
 GET http://localhost:5000/api/users
@@ -190,6 +208,7 @@ Response: 200 OK
 ```
 
 ### Test Case 3: Update User (PUT)
+
 ```
 Request:
 PUT http://localhost:5000/api/users/507f1f77bcf86cd799439011
@@ -216,6 +235,7 @@ Response: 200 OK
 ```
 
 ### Test Case 4: Delete User (DELETE)
+
 ```
 Request:
 DELETE http://localhost:5000/api/users/507f1f77bcf86cd799439011
@@ -240,6 +260,7 @@ Response: 200 OK
 ## 📚 Files Created
 
 ### 1. `server.js` (225 lines)
+
 - Express application setup
 - MongoDB connection logic
 - 4 CRUD route endpoints
@@ -248,23 +269,27 @@ Response: 200 OK
 - **Every section documented with comments**
 
 ### 2. `models/User.js` (45 lines)
+
 - Mongoose Schema definition
 - Field validation rules
 - Type specifications
 - **Each field documented**
 
 ### 3. `config/.env` (7 lines)
+
 - MongoDB connection URI
 - Server port configuration
 - Environment mode setting
 - **Usage examples included**
 
 ### 4. `package.json`
+
 - Dependencies defined (express, mongoose, dotenv)
 - npm start script added
 - Project metadata
 
 ### 5. `README.md` (260+ lines)
+
 - Complete API documentation
 - Installation instructions
 - All endpoint descriptions
@@ -273,12 +298,14 @@ Response: 200 OK
 - Error handling explanation
 
 ### 6. `QUICKSTART.md`
+
 - Quick start guide
 - Server startup instructions
 - Testing checklist
 - Troubleshooting tips
 
 ### 7. `.gitignore`
+
 - Node modules excluded
 - Environment files protected
 - Build artifacts ignored
@@ -290,12 +317,12 @@ Response: 200 OK
 
 All user inputs are validated:
 
-| Field | Requirements | Validation |
-|-------|-------------|-----------|
-| firstName | Required | String, trimmed |
-| lastName | Required | String, trimmed |
-| email | Required | Valid email format, unique, lowercase |
-| age | Optional | Number between 1-120 |
+| Field     | Requirements | Validation                            |
+| --------- | ------------ | ------------------------------------- |
+| firstName | Required     | String, trimmed                       |
+| lastName  | Required     | String, trimmed                       |
+| email     | Required     | Valid email format, unique, lowercase |
+| age       | Optional     | Number between 1-120                  |
 
 ---
 
@@ -335,6 +362,7 @@ All user inputs are validated:
 ## 🎓 Learning Outcomes
 
 This checkpoint demonstrates:
+
 - Node.js and Express server creation
 - Mongoose ODM for MongoDB
 - RESTful API design patterns
@@ -347,6 +375,7 @@ This checkpoint demonstrates:
 ## ✨ Status: COMPLETE AND READY FOR TESTING
 
 All requirements from the checkpoint have been fulfilled:
+
 1. ✅ Node.js project initialized
 2. ✅ Dependencies installed
 3. ✅ Environment variables configured

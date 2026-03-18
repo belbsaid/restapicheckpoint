@@ -18,6 +18,7 @@ restapicheckpoint/
 ## Installation
 
 1. **Install dependencies:**
+
    ```bash
    npm install
    ```
@@ -30,6 +31,7 @@ restapicheckpoint/
 ## Running the Server
 
 Start the server using:
+
 ```bash
 npm start
 ```
@@ -39,9 +41,11 @@ The server will run on `http://localhost:5000` by default.
 ## API Endpoints
 
 ### 1. GET /api/users
+
 **Description:** Retrieve all users from the database
 
 **Response:**
+
 ```json
 {
   "message": "Users retrieved successfully",
@@ -61,9 +65,11 @@ The server will run on `http://localhost:5000` by default.
 ```
 
 ### 2. POST /api/users
+
 **Description:** Create a new user in the database
 
 **Request Body:**
+
 ```json
 {
   "firstName": "John",
@@ -74,6 +80,7 @@ The server will run on `http://localhost:5000` by default.
 ```
 
 **Response (201 Created):**
+
 ```json
 {
   "message": "User created successfully",
@@ -90,12 +97,15 @@ The server will run on `http://localhost:5000` by default.
 ```
 
 ### 3. PUT /api/users/:id
+
 **Description:** Update an existing user by ID
 
 **Parameters:**
+
 - `id` (URL parameter): User's MongoDB ObjectId
 
 **Request Body:**
+
 ```json
 {
   "firstName": "Jane",
@@ -104,6 +114,7 @@ The server will run on `http://localhost:5000` by default.
 ```
 
 **Response (200 OK):**
+
 ```json
 {
   "message": "User updated successfully",
@@ -120,12 +131,15 @@ The server will run on `http://localhost:5000` by default.
 ```
 
 ### 4. DELETE /api/users/:id
+
 **Description:** Remove a user from the database by ID
 
 **Parameters:**
+
 - `id` (URL parameter): User's MongoDB ObjectId
 
 **Response (200 OK):**
+
 ```json
 {
   "message": "User deleted successfully",
@@ -144,12 +158,14 @@ The server will run on `http://localhost:5000` by default.
 ## Testing with Postman
 
 ### Prerequisites
+
 - Download and install [Postman](https://www.postman.com/downloads/)
 - Ensure MongoDB is running locally or MongoDB Atlas is accessible
 
 ### Test Steps
 
 #### 1. Create a New User (POST)
+
 - **Method:** POST
 - **URL:** `http://localhost:5000/api/users`
 - **Headers:** `Content-Type: application/json`
@@ -165,12 +181,14 @@ The server will run on `http://localhost:5000` by default.
 - **Expected Status:** 201 Created
 
 #### 2. Get All Users (GET)
+
 - **Method:** GET
 - **URL:** `http://localhost:5000/api/users`
 - **Expected Status:** 200 OK
 - **Response:** List of all users
 
 #### 3. Update a User (PUT)
+
 - **Method:** PUT
 - **URL:** `http://localhost:5000/api/users/{user_id}`
   - Replace `{user_id}` with an actual user ID from the GET response
@@ -185,6 +203,7 @@ The server will run on `http://localhost:5000` by default.
 - **Expected Status:** 200 OK
 
 #### 4. Delete a User (DELETE)
+
 - **Method:** DELETE
 - **URL:** `http://localhost:5000/api/users/{user_id}`
   - Replace `{user_id}` with an actual user ID
@@ -200,6 +219,7 @@ The server will run on `http://localhost:5000` by default.
 ## Error Handling
 
 The API returns appropriate HTTP status codes and error messages:
+
 - `400 Bad Request` - Missing or invalid data
 - `404 Not Found` - User not found
 - `409 Conflict` - Email already exists
@@ -208,6 +228,7 @@ The API returns appropriate HTTP status codes and error messages:
 ## Environment Variables
 
 Configure these in `config/.env`:
+
 - `MONGODB_URI` - MongoDB connection string
 - `PORT` - Server port (default: 5000)
 - `NODE_ENV` - Environment (development/production)
